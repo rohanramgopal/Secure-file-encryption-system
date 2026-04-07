@@ -16,10 +16,10 @@ pip-delete-this-directory.txt
 .coverage.*
 .cache
 nosetests.xml
-coverage.xml
+secret.key
+uploads/
 *.cover
 *.log
-.git
 .mypy_cache
 .pytest_cache
 .hypothesis
